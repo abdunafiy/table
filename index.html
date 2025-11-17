@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <title>ZenWorks - Table Layout (Simple)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    /* Gaya sederhana agar tampak rapi walau menggunakan table */
+    body {
+      font-family: "Georgia", "Times New Roman", Times, serif;
+      background: #efefef;
+      margin: 0;
+      padding: 20px;
+    }
+    table.layout {
+      width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      border-collapse: collapse;
+      box-shadow: 0 0 0 10px #d3d3d3 inset;
+    }
+    /* header */
+    .header {
+      padding: 20px;
+      vertical-align: middle;
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #6a3b2a;
+      letter-spacing: 1px;
+    }
+    .subtle {
+      font-size: 11px;
+      color: #7a7a7a;
+    }
+    /* content */
+    .left-col {
+      width: 160px;
+      vertical-align: top;
+      padding: 20px;
+    }
+    .main-col {
+      width: 520px;
+      vertical-align: top;
+      padding: 40px 30px;
+      line-height: 1.5;
+    }
+    .right-col {
+      width: 120px;
+      vertical-align: top;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .postit {
+      background: #fff79a;
+      border: 1px solid #e0d86b;
+      padding: 12px;
+      box-shadow: 3px 3px 0 rgba(0,0,0,0.08);
+      font-size: 13px;
+    }
+    h1.section {
+      font-family: "Arial", sans-serif;
+      letter-spacing: 2px;
+      font-size: 20px;
+      margin: 0 0 14px 0;
+      color: #5a2a1a;
+    }
+    h2.sub {
+      font-size: 16px;
+      margin: 20px 0 8px 0;
+      color: #3c1f12;
+    }
+    p {
+      margin: 8px 0 12px 0;
+      color: #3d3d3d;
+    }
+    .small-link {
+      font-size: 12px;
+      color: #2e5a9a;
+      text-decoration: underline;
+    }
+
+    /* make table look like paper edge */
+    .paper-edge {
+      border-left: 1px solid #cfcfcf;
+      border-right: 1px solid #cfcfcf;
+    }
+  </style>
+</head>
+<body>
+  <table class="layout paper-edge" cellpadding="0" cellspacing="0" role="presentation">
+    <!-- HEADER -->
+    <tr>
+      <td colspan="3" class="header">
+        <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+          <tr>
+            <td style="vertical-align: middle;">
+              <div class="logo">ZenWorks</div>
+              <div class="subtle">A DIVISION OF CSSZEN GARDEN</div>
+            </td>
+            <td style="text-align:right; vertical-align: middle;">
+              <div class="subtle">"The work we do demonstrates the visually stunning results..."</div>
+              <div style="margin-top:6px;"><a href="#" class="small-link">Download the example html file and css file</a></div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- MAIN CONTENT ROW -->
+    <tr>
+      <!-- LEFT: resources / post-it -->
+      <td class="left-col">
+        <div class="postit">
+          <strong>RESOURCES:</strong>
+          <ul style="padding-left:16px; margin:10px 0 0 0; font-size:13px;">
+            <li><a href="#" class="small-link">View This Design's CSS</a></li>
+            <li><a href="#" class="small-link">CSS Resources</a></li>
+            <li><a href="#" class="small-link">FAQ</a></li>
+            <li><a href="#" class="small-link">Submit a Design</a></li>
+            <li><a href="#" class="small-link">Translations</a></li>
+          </ul>
+        </div>
+      </td>
+
+      <!-- CENTER: main article -->
+      <td class="main-col">
+        <h1 class="section">THE ROAD TO ENLIGHTENMENT</h1>
+
+        <p>
+          Littering a dark and dreary road lay the past relics of browser-specific tags, incompatible <em>DOMs</em>, broken <strong>CSS</strong> support, and abandoned browsers.
+        </p>
+
+        <p>
+          We must clear the mind of the past. Web enlightenment has been achieved thanks to the tireless efforts of folk like the <a href="#" class="small-link">W3C</a>, <a href="#" class="small-link">WaSP</a>, and the major browser creators.
+        </p>
+
+        <h2 class="sub">SO WHAT IS THIS ABOUT?</h2>
+        <p>
+          There is a continuing need to show the power of <strong>CSS</strong>. The Zen Garden aims to excite, inspire, and encourage participation. To begin, view some of the existing designs in the list.
+        </p>
+
+        <p>
+          Clicking on any one will load the style sheet into this very page. The <strong>HTML</strong> remains the same, the only thing that has changed is the external <strong>CSS</strong> file. Yes, really.
+        </p>
+
+        <h2 class="sub">PARTICIPATION</h2>
+        <p>
+          Strong visual design has always been our focus. You are modifying this page, so strong <strong>CSS</strong> skills are necessary too, but the example files are commented well enough that even <strong>CSS</strong> novices can use them as starting points.
+        </p>
+
+        <p>
+          You may modify the style sheet in any way you wish, but not the <strong>HTML</strong>. This may seem daunting at first if you've never worked this way before, but follow the listed links to learn more.
+        </p>
+
+        <h2 class="sub">BENEFITS</h2>
+        <p>
+          Why participate? For recognition, inspiration, and a resource we can all refer to showing people how amazing <strong>CSS</strong> really can be.
+        </p>
+
+        <h2 class="sub">REQUIREMENTS</h2>
+        <p>
+          Where possible, we would like to see mostly <strong>CSS 1 &amp; 2</strong> usage. <strong>CSS 3 &amp; 4</strong> should be limited to new techniques that don't break older browsers.
+        </p>
+      </td>
+
+      <!-- RIGHT: decorative pen -->
+      <td class="right-col">
+        <!-- Ganti src sesuai file gambar yang tersedia, atau hapus <img> jika tidak ada -->
+        <img src="pen.png" alt="pen" style="max-width:100px; display:block; margin:20px auto;" />
+        <div style="font-size:12px; color:#777; margin-top:10px;">decorative pen</div>
+      </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+      <td colspan="3" style="padding:18px 30px; font-size:12px; color:#666; border-top:1px solid #e6e6e6;">
+        <strong>HTML CSS CC A11Y GH</strong> &nbsp; | &nbsp; The CSS Zen Garden invites you to relax and meditate on the important lessons of the masters.
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
